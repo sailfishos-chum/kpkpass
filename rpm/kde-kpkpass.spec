@@ -41,7 +41,7 @@ The %{name}-devel package contains libraries and header files for
 developing applications that use %{name}.
 
 %prep
-%autosetup -p1 -n %{name}-v%{version}/upstream
+%autosetup -p1 -n %{name}-%{version}/upstream
 
 %build
 %cmake_kf6
